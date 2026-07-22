@@ -11,6 +11,8 @@ repos, so what's visible here is a thin slice.
 **Public bits:**
 - [ch-migrate](https://github.com/DRYCodeWorks/clickhouse-migrate) —
   schema migration tool for ClickHouse
+- [tailctl](https://github.com/DRYCodeWorks/tailctl) —
+  per-identity Tailscale networking for parallel agent sessions on one Mac
 - [terragrunt-action](https://github.com/drycode/terragrunt-action) —
   GitHub Action for installing and running Terragrunt
 - [drycodeworks.com](https://drycodeworks.com) — more on what I do
